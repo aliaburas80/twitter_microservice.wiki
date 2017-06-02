@@ -1,0 +1,2 @@
+Welcome to the twitter_microservice wiki!
+This microserivce will handel post segment of messages contaion links, hanshtags and messages to tweeter and keep message length equal or less than 140 characters. You can add as many as you like hashtages and links and this service will manage segment messages and post them.
